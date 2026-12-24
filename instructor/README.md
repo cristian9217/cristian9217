@@ -9,7 +9,7 @@ practical and theoretical learning.
 
 ## Course I Teach 
 - [COSC 230 - Computer Science Programming I - Python](COSC230/)
-- [COSC 335 - Data Structures](COSC335/)
+- [COSC 335 - Data Structures - C++](COSC335/)
 - [COSC 350 - Programming Languages](COSC350/)
 
 ## Course I Taught
